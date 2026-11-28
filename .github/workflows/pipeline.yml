@@ -17,7 +17,7 @@ on:
 
 env:
   CICD_RUN: "${{ github.event_name == 'pull_request' && 'True' || 'False' }}"
-  DATA_DIR: "/home/runner/work/medium_scraper/medium_scraper/output"
+  DATA_DIR: "${{ github.workspace }}/output"
   DBT_PROFILES_DIR: "${{ github.workspace }}/dbt"
   DBT_PROJECT_DIR: "${{ github.workspace }}/dbt"
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -26,8 +26,11 @@ env:
 
 jobs:
   pipeline:
-    # Pinned: Medium's Cloudflare returns 403 to the scraper on the ubuntu-latest (26.04) image.
-    runs-on: ubuntu-24.04
+    # Medium's Cloudflare blocks some GitHub-hosted runner IPs (and the 26.04 image), so
+    # scheduled/dispatch runs use the self-hosted runner labelled by the PIPELINE_RUNNER_LABEL
+    # repo variable when set. PRs always stay on hosted runners: this repo is public, so
+    # fork PRs must never execute on a self-hosted machine.
+    runs-on: ${{ github.event_name != 'pull_request' && vars.PIPELINE_RUNNER_LABEL || 'ubuntu-24.04' }}
     # Ingestion waits out GitHub rate limits rather than failing, so the job needs
     # headroom beyond a normal ~20 minute run for days when throttling is heavy.
     timeout-minutes: 90
@@ -49,7 +52,9 @@ jobs:
         uses: actions/cache@v3
         with:
             path: .venv
-            key: venv-${{ runner.os }}-${{ steps.setup-python.outputs.python-version }}-${{ hashFiles('**/poetry.lock') }}
+            # runner.environment keeps self-hosted and GitHub-hosted venvs apart: a venv's
+            # interpreter symlinks only resolve on the kind of runner that built it.
+            key: venv-${{ runner.environment }}-${{ runner.os }}-${{ steps.setup-python.outputs.python-version }}-${{ hashFiles('**/poetry.lock') }}
 
       - name: Install python dependencies
         if: steps.cached-poetry-dependencies.outputs.cache-hit != 'true'
@@ -58,7 +63,9 @@ jobs:
       - run: poetry run pre-commit run -a
         if: github.event_name == 'pull_request'
 
-      - run: poetry run ingestion
+      # Step name is matched by retry_pipeline.yml; keep them in sync.
+      - name: Ingestion
+        run: poetry run ingestion
 
       - run: poetry run transformation
 
@@ -92,12 +99,13 @@ jobs:
           new_branch: weekly_run_branch_${{ github.run_id }}
 
       # To ensure the PR triggers CI workflows it needs to use someone's PAT instead of the default GITHUB_TOKEN
+      # GH_TOKEN takes precedence over GITHUB_TOKEN, and nothing is written to disk or to
+      # gh's config, which would persist on a self-hosted runner.
       - name: Create Pull Request
         if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ secrets.PAT_GITHUB }}
         run: |
-          export GITHUB_TOKEN= && \
-          echo ${{ secrets.PAT_GITHUB }} > token.txt && \
-          gh auth login --with-token < token.txt && \
           gh pr create -B main -H weekly_run_branch_${{ github.run_id }} --title 'weekly_run ${{ github.run_id }}' --body 'Created by Github action' --label 'automerge'
 
   automerge_pull_requests:

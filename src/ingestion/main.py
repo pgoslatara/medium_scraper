@@ -10,11 +10,14 @@ def main() -> None:
         "dbt",
     ]
 
-    github_repo_interactors_run()
+    # Medium runs first: Cloudflare blocks some runner IPs outright, so fail within a
+    # minute (and let retry_pipeline.yml re-run on a fresh runner) instead of after the
+    # ~25 minute GitHub ingestion.
     MediumWebScraper(
         lookback_days=get_ingestion_lookback_days(),
         tags=tags,
     ).run()
+    github_repo_interactors_run()
 
 
 if __name__ == "__main__":

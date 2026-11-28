@@ -1,0 +1,49 @@
+name: retry_pipeline
+
+# Medium's Cloudflare blocks some GitHub-hosted runner IPs outright, and retrying from the
+# same runner never helps. Re-running the failed job lands on a fresh runner (and usually a
+# fresh IP). Only ingestion failures are retried: a later failure may come after the
+# weekly emails were sent, and a re-run would send them again.
+# workflow_run only fires for workflow files on the default branch.
+on:
+  workflow_run:
+    workflows: [pipeline]
+    types: [completed]
+
+permissions:
+  actions: write
+
+env:
+  # Total attempts, including the original run.
+  MAX_ATTEMPTS: 3
+  PIPELINE_RUN_ID: ${{ github.event.workflow_run.id }}
+
+jobs:
+  rerun_failed_ingestion:
+    if: >-
+      github.event.workflow_run.conclusion == 'failure'
+      && github.event.workflow_run.event != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Re-run pipeline if ingestion failed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
+        run: |
+          if [ "$RUN_ATTEMPT" -ge "$MAX_ATTEMPTS" ]; then
+            echo "::warning::Pipeline run $PIPELINE_RUN_ID failed on attempt $RUN_ATTEMPT of $MAX_ATTEMPTS, not retrying."
+            exit 0
+          fi
+
+          failed_steps=$(gh run view "$PIPELINE_RUN_ID" --json jobs \
+            --jq '[.jobs[].steps[]? | select(.conclusion == "failure") | .name] | join(", ")')
+          echo "Failed steps: ${failed_steps:-none}"
+
+          if [ "$failed_steps" != "Ingestion" ]; then
+            echo "Failure was not in the Ingestion step, not retrying."
+            exit 0
+          fi
+
+          echo "Re-running failed jobs of pipeline run $PIPELINE_RUN_ID (attempt $((RUN_ATTEMPT + 1)) of $MAX_ATTEMPTS)."
+          gh run rerun "$PIPELINE_RUN_ID" --failed
