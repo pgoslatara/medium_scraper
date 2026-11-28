@@ -36,8 +36,7 @@ class MediumWebScraper:
             )
 
             # Medium intermittently blocks the scrape for a given tag. Treat a failed tag
-            # as non-fatal so one blocked tag does not abort the whole pipeline (the
-            # GitHub Discussions data is already gathered by this point).
+            # as non-fatal so one blocked tag does not abort the whole pipeline.
             try:
                 scraped_data = self.scrape_blogs(tag=tag)
             except MediumGraphQLError:
