@@ -2,6 +2,7 @@ import json
 import os
 import time
 import uuid
+from dataclasses import dataclass
 from datetime import datetime
 from functools import lru_cache, partial
 from glob import glob
@@ -386,14 +387,46 @@ def extract_graphql_page(
 
 # Medium sits behind Cloudflare bot management, which challenges clients whose TLS
 # fingerprint does not match their User-Agent. curl_cffi impersonates a real browser's
-# TLS/HTTP2 handshake and headers so requests from hosted CI runners are not challenged.
-MEDIUM_BROWSER_IMPERSONATION = "edge"
+# TLS/HTTP2 handshake and headers. Cloudflare's verdict per fingerprint changes over time
+# (edge passed every probe on 2026-11-20 and was challenged on every request a week later
+# while the others passed), so on a challenge the next fingerprint is tried, and the one
+# that works stays active for the rest of the run.
+MEDIUM_BROWSER_IMPERSONATIONS = ("chrome", "firefox", "safari", "edge")
+
+
+@dataclass
+class _ImpersonationState:
+    index: int = 0
+
+
+_medium_impersonation = _ImpersonationState()
+
+
+def get_medium_impersonation() -> str:
+    return MEDIUM_BROWSER_IMPERSONATIONS[_medium_impersonation.index]
+
+
+def rotate_medium_impersonation() -> str:
+    """Switch to the next fingerprint (wrapping around) and return it."""
+    _medium_impersonation.index = (_medium_impersonation.index + 1) % len(
+        MEDIUM_BROWSER_IMPERSONATIONS
+    )
+    return get_medium_impersonation()
 
 
 @lru_cache
+def _create_impersonated_session(impersonate: str) -> curl_requests.Session:
+    logger.info(f"Creating re-usable requests session impersonating '{impersonate}'...")
+    return curl_requests.Session(impersonate=impersonate)
+
+
 def create_requests_session() -> curl_requests.Session:
-    logger.info("Creating re-usable requests session...")
-    return curl_requests.Session(impersonate=MEDIUM_BROWSER_IMPERSONATION)
+    """Shared session using the currently active browser fingerprint."""
+    return _create_impersonated_session(get_medium_impersonation())
+
+
+def is_cloudflare_challenge(response: Any) -> bool:
+    return response.status_code == 403 and "<title>Just a moment...</title>" in response.text
 
 
 @lru_cache
@@ -529,9 +562,18 @@ class MediumGraphQLError(Exception):
 def medium_post_graphql_request(
     headers: dict[str, str], json: list[dict[str, Collection[str]]]
 ) -> dict[str, Any]:
-    response = create_requests_session().post(
-        "https://medium.com/_/graphql", headers=headers, json=json
-    )
+    # Try each fingerprint once per attempt; @retry then backs off and cycles through again.
+    for _ in MEDIUM_BROWSER_IMPERSONATIONS:
+        response = create_requests_session().post(
+            "https://medium.com/_/graphql", headers=headers, json=json
+        )
+        if not is_cloudflare_challenge(response):
+            break
+        challenged = get_medium_impersonation()
+        logger.warning(
+            f"Cloudflare challenged the '{challenged}' fingerprint, "
+            f"switching to '{rotate_medium_impersonation()}'."
+        )
 
     # Medium intermittently blocks/throttles unauthenticated GraphQL requests, returning
     # an empty or HTML body instead of JSON. Surface the status and a body snippet so the
