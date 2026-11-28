@@ -79,6 +79,9 @@ class MediumWebScraper:
                 ][0]
             except Exception:
                 author_name = "Unable to parse"
+                logger.warning(
+                    f"Could not parse author page {author_url} (status {page.status_code})."
+                )
 
             num_followers_base = list(
                 {
@@ -99,13 +102,18 @@ class MediumWebScraper:
                     num_followers = int(num_followers_raw)
 
             div_data = [x.text for x in soup.find_all("div")]
-            if num_followers == 1:
-                base = div_data[0][div_data[0].rfind("Follower") + 8 :]
+            if not div_data:
+                # Error, rate-limit or empty bodies have no <div>; keep the author as a
+                # placeholder rather than failing every author in the pool.
+                short_bio = ""
             else:
-                base = div_data[0][div_data[0].rfind("Follower") + 9 :]
-            short_bio = base[: base.find("Follow")]
-            if short_bio.startswith("appSign upSign InWriteSign"):
-                short_bio = ""  # Accounting for authors with no biography
+                if num_followers == 1:
+                    base = div_data[0][div_data[0].rfind("Follower") + 8 :]
+                else:
+                    base = div_data[0][div_data[0].rfind("Follower") + 9 :]
+                short_bio = base[: base.find("Follow")]
+                if short_bio.startswith("appSign upSign InWriteSign"):
+                    short_bio = ""  # Accounting for authors with no biography
 
             return {
                 "extraction_id": get_extraction_id(),
