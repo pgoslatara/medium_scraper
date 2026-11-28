@@ -31,7 +31,7 @@ class FakeSession:
         self.blocked = blocked
         self.calls = calls
 
-    def post(self, url: str, **kwargs: Any) -> FakeResponse:
+    def request(self, method: str, url: str, **kwargs: Any) -> FakeResponse:
         self.calls.append(self.impersonate)
         if self.impersonate in self.blocked:
             return FakeResponse(status_code=403, text=CHALLENGE_BODY)
@@ -93,7 +93,7 @@ def test_plain_403_does_not_rotate(monkeypatch: pytest.MonkeyPatch) -> None:
     """Only a Cloudflare challenge page triggers a fingerprint switch."""
 
     class Plain403Session(FakeSession):
-        def post(self, url: str, **kwargs: Any) -> FakeResponse:
+        def request(self, method: str, url: str, **kwargs: Any) -> FakeResponse:
             self.calls.append(self.impersonate)
             return FakeResponse(status_code=403, text="Forbidden")
 
@@ -107,3 +107,16 @@ def test_plain_403_does_not_rotate(monkeypatch: pytest.MonkeyPatch) -> None:
     with pytest.raises(MediumGraphQLError):
         _post()
     assert calls == ["chrome"]
+
+
+def test_concurrent_challenges_rotate_once() -> None:
+    """Threads challenged on the same fingerprint must not skip past working ones."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    with ThreadPoolExecutor(max_workers=8) as executor:
+        active = list(
+            executor.map(lambda _: utils_module.rotate_medium_impersonation("chrome"), range(8))
+        )
+
+    assert utils_module.get_medium_impersonation() == "firefox"
+    assert set(active) == {"firefox"}

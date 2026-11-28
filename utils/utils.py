@@ -1,5 +1,6 @@
 import json
 import os
+import threading
 import time
 import uuid
 from dataclasses import dataclass
@@ -406,12 +407,22 @@ def get_medium_impersonation() -> str:
     return MEDIUM_BROWSER_IMPERSONATIONS[_medium_impersonation.index]
 
 
-def rotate_medium_impersonation() -> str:
-    """Switch to the next fingerprint (wrapping around) and return it."""
-    _medium_impersonation.index = (_medium_impersonation.index + 1) % len(
-        MEDIUM_BROWSER_IMPERSONATIONS
-    )
-    return get_medium_impersonation()
+# Author pages are fetched from a thread pool, so rotation must be atomic.
+_medium_impersonation_lock = threading.Lock()
+
+
+def rotate_medium_impersonation(challenged: str) -> str:
+    """Move past the challenged fingerprint (wrapping around) and return the active one.
+
+    A no-op if another thread already rotated away from it, so concurrent challenges on
+    the same fingerprint advance the rotation once rather than skipping working ones.
+    """
+    with _medium_impersonation_lock:
+        if get_medium_impersonation() == challenged:
+            _medium_impersonation.index = (_medium_impersonation.index + 1) % len(
+                MEDIUM_BROWSER_IMPERSONATIONS
+            )
+        return get_medium_impersonation()
 
 
 @lru_cache
@@ -427,6 +438,23 @@ def create_requests_session() -> curl_requests.Session:
 
 def is_cloudflare_challenge(response: Any) -> bool:
     return response.status_code == 403 and "<title>Just a moment...</title>" in response.text
+
+
+def medium_request(method: str, url: str, **kwargs: Any) -> Any:
+    """Send a request to Medium, trying each fingerprint once until one is not challenged.
+
+    Returns the last response, which is still a challenge if every fingerprint was.
+    """
+    for _ in MEDIUM_BROWSER_IMPERSONATIONS:
+        impersonation = get_medium_impersonation()
+        response = _create_impersonated_session(impersonation).request(method, url, **kwargs)
+        if not is_cloudflare_challenge(response):
+            break
+        logger.warning(
+            f"Cloudflare challenged the '{impersonation}' fingerprint, "
+            f"switching to '{rotate_medium_impersonation(impersonation)}'."
+        )
+    return response
 
 
 @lru_cache
@@ -562,18 +590,8 @@ class MediumGraphQLError(Exception):
 def medium_post_graphql_request(
     headers: dict[str, str], json: list[dict[str, Collection[str]]]
 ) -> dict[str, Any]:
-    # Try each fingerprint once per attempt; @retry then backs off and cycles through again.
-    for _ in MEDIUM_BROWSER_IMPERSONATIONS:
-        response = create_requests_session().post(
-            "https://medium.com/_/graphql", headers=headers, json=json
-        )
-        if not is_cloudflare_challenge(response):
-            break
-        challenged = get_medium_impersonation()
-        logger.warning(
-            f"Cloudflare challenged the '{challenged}' fingerprint, "
-            f"switching to '{rotate_medium_impersonation()}'."
-        )
+    # Each attempt tries every fingerprint; @retry then backs off and cycles through again.
+    response = medium_request("POST", "https://medium.com/_/graphql", headers=headers, json=json)
 
     # Medium intermittently blocks/throttles unauthenticated GraphQL requests, returning
     # an empty or HTML body instead of JSON. Surface the status and a body snippet so the
