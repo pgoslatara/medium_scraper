@@ -36,7 +36,14 @@ class SendNewDbtRepoEmail:
         return dict(data)
 
     def run(self) -> None:
-        blogs = self.get_recent_repos()
+        repos = self.get_recent_repos()
+
+        # Stay silent on weeks with no new dbt-labs repos rather than sending an
+        # email with an empty table.
+        if not repos["repo_name"]:
+            logger.info("No new dbt repos, skipping email.")
+            return
+
         logger.info("Assembling email...")
 
         sender_email_address = os.getenv("SENDER_EMAIL_ADDRESS")
@@ -49,8 +56,8 @@ class SendNewDbtRepoEmail:
         msg["To"] = recipient_email_address
 
         formatted_repos = tabulate(
-            list(map(list, zip(*[v for k, v in blogs.items()]))),
-            blogs.keys(),  # type: ignore
+            list(map(list, zip(*[v for k, v in repos.items()]))),
+            repos.keys(),  # type: ignore
             tablefmt="unsafehtml",
         )
         msg.set_content(

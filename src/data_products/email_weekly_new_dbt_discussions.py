@@ -37,7 +37,14 @@ class SendNewDbtDiscussionEmail:
         return dict(data)
 
     def run(self) -> None:
-        blogs = self.get_recent_discussions()
+        discussions = self.get_recent_discussions()
+
+        # Stay silent on weeks with no new dbt-labs discussions rather than sending
+        # an email with an empty table.
+        if not discussions["discussion_url"]:
+            logger.info("No new dbt discussions, skipping email.")
+            return
+
         logger.info("Assembling email...")
 
         sender_email_address = os.getenv("SENDER_EMAIL_ADDRESS")
@@ -50,8 +57,8 @@ class SendNewDbtDiscussionEmail:
         msg["To"] = recipient_email_address
 
         formatted_discussions = tabulate(
-            list(map(list, zip(*[v for k, v in blogs.items()]))),
-            blogs.keys(),  # type: ignore
+            list(map(list, zip(*[v for k, v in discussions.items()]))),
+            discussions.keys(),  # type: ignore
             tablefmt="unsafehtml",
         )
         msg.set_content(
