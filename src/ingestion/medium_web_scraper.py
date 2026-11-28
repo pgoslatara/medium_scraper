@@ -1,22 +1,60 @@
+import json
 import time
 from datetime import datetime, timedelta
 from multiprocessing.pool import ThreadPool
 from typing import Any, Dict, List, Optional
-
-from bs4 import BeautifulSoup
-from retry import retry
+from urllib.parse import urlparse
 
 from utils.logger import logger
 from utils.utils import (
     MediumGraphQLError,
-    create_requests_session,
     get_extracted_at,
     get_extracted_at_epoch,
     get_extraction_id,
     get_json_content,
     medium_post_graphql_request,
+    medium_request,
     save_to_landing_zone,
 )
+
+AUTHOR_SCRAPE_THREADS = 4
+UNPARSED_AUTHOR: Dict[str, object] = {
+    "author_name": "Unable to parse",
+    "num_followers": 0,
+    "short_bio": "",
+}
+
+
+def parse_author_page(html: str, author_url: str) -> Optional[Dict[str, object]]:
+    """Read an author's name, follower count and bio from a Medium profile page.
+
+    Medium embeds its Apollo client cache as `window.__APOLLO_STATE__ = {...};`. Its User
+    record is far more stable than the page's generated CSS class names, which the
+    previous scraper matched and which left every author as "Unable to parse".
+    """
+    marker = html.find("window.__APOLLO_STATE__")
+    if marker == -1:
+        return None
+    try:
+        state, _ = json.JSONDecoder().raw_decode(html, html.index("{", marker))
+    except ValueError:
+        return None
+
+    # Profile URLs are https://medium.com/@<username>; match the User record on it, since
+    # the cache also holds other users (e.g. publication editors) mentioned on the page.
+    username = urlparse(author_url).path.strip("/").lstrip("@").lower()
+    for record in state.values():
+        if (
+            isinstance(record, dict)
+            and record.get("__typename") == "User"
+            and str(record.get("username", "")).lower() == username
+        ):
+            return {
+                "author_name": record.get("name") or UNPARSED_AUTHOR["author_name"],
+                "num_followers": int((record.get("socialStats") or {}).get("followerCount") or 0),
+                "short_bio": record.get("bio") or "",
+            }
+    return None
 
 
 class MediumWebScraper:
@@ -62,67 +100,26 @@ class MediumWebScraper:
             file_name=f"domain=medium_authors/schema_version=2/extracted_at={get_extracted_at_epoch()}/extraction_id={get_extraction_id()}.json",
         )
 
-    # Has a habit of failing so keeping the retry logic tight
     def scrape_authors(self, extraction_id: str) -> List[Dict[str, object]]:
-        @retry(tries=1, delay=3)
         def medium_scrape_authors(author_url: str) -> Dict[str, object]:
             time.sleep(1)  # To avoid rate limit detection
             logger.info(f"Scraping author URL: {author_url}...")
 
-            page = create_requests_session().get(f"{author_url}")
-            soup = BeautifulSoup(page.text, "html.parser")
-
-            # Fails very often so using placeholder to avoid failing the entire pipeline.
-            try:
-                author_name = [
-                    x.text for x in soup.find_all("h2") if str(x).find("author-name") > 0
-                ][0]
-            except Exception:
-                author_name = "Unable to parse"
+            page = medium_request("GET", author_url)
+            # A missing author must not fail the pipeline, so fall back to a placeholder.
+            author = parse_author_page(html=page.text, author_url=author_url)
+            if author is None:
                 logger.warning(
                     f"Could not parse author page {author_url} (status {page.status_code})."
                 )
-
-            num_followers_base = list(
-                {
-                    x.text
-                    for x in soup.find_all("a", {"rel": "noopener follow"})
-                    if x.text.endswith("Follower") or x.text.endswith("Followers")
-                }
-            )
-            if num_followers_base == []:
-                num_followers = 0
-            else:
-                num_followers_raw = (
-                    num_followers_base[0].replace(" Followers", "").replace(" Follower", "")
-                )
-                if num_followers_raw.endswith("K"):
-                    num_followers = int(float(num_followers_raw[:-1]) * 1000)
-                else:
-                    num_followers = int(num_followers_raw)
-
-            div_data = [x.text for x in soup.find_all("div")]
-            if not div_data:
-                # Error, rate-limit or empty bodies have no <div>; keep the author as a
-                # placeholder rather than failing every author in the pool.
-                short_bio = ""
-            else:
-                if num_followers == 1:
-                    base = div_data[0][div_data[0].rfind("Follower") + 8 :]
-                else:
-                    base = div_data[0][div_data[0].rfind("Follower") + 9 :]
-                short_bio = base[: base.find("Follow")]
-                if short_bio.startswith("appSign upSign InWriteSign"):
-                    short_bio = ""  # Accounting for authors with no biography
+                author = UNPARSED_AUTHOR
 
             return {
                 "extraction_id": get_extraction_id(),
                 "extracted_at": get_extracted_at(),
                 "extracted_at_epoch": get_extracted_at_epoch(),
-                "author_name": author_name,
                 "author_url": author_url,
-                "num_followers": num_followers,
-                "short_bio": short_bio,
+                **author,
             }
 
         data = [
@@ -134,7 +131,8 @@ class MediumWebScraper:
         author_urls = list(set({x["author_url"] for x in data}))
         logger.info(f"Found {len(author_urls)} distinct authors.")
 
-        pool = ThreadPool(8)
+        # Kept modest to limit bursts of requests to Medium (8 threads saw 403s on author pages).
+        pool = ThreadPool(AUTHOR_SCRAPE_THREADS)
         author_data = pool.map(
             lambda author_url: medium_scrape_authors(str(author_url)),
             author_urls[0:],
