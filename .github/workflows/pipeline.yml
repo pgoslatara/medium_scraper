@@ -5,8 +5,7 @@ on:
     branches:
       - main
 
-  schedule:
-    - cron: "0 4 * * 5"
+  # bmax-schedule: "0 4 * * 5"
 
   workflow_dispatch:
     inputs:
