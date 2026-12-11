@@ -12,7 +12,8 @@ on:
       ingestion_lookback_days:
         description: The number of days into the past for which to ingest data for
         required: true
-        default: 2
+        # bmax-scheduler dispatches without inputs, so this default is the weekly lookback.
+        default: 7
 
 env:
   CICD_RUN: "${{ github.event_name == 'pull_request' && 'True' || 'False' }}"
