@@ -1,8 +1,7 @@
 name: Pre-commit auto-update
 
 on:
-  schedule:
-    - cron: "0 0 3 * *"
+  # bmax-schedule: "0 0 3 * *"
   workflow_dispatch:
 
 jobs:
