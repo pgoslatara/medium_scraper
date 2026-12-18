@@ -54,7 +54,8 @@ jobs:
             path: .venv
             # runner.environment keeps self-hosted and GitHub-hosted venvs apart: a venv's
             # interpreter symlinks only resolve on the kind of runner that built it.
-            key: venv-${{ runner.environment }}-${{ runner.os }}-${{ steps.setup-python.outputs.python-version }}-${{ hashFiles('**/poetry.lock') }}
+            # github.workspace is included because console scripts hardcode the venv's absolute path.
+            key: venv-${{ runner.environment }}-${{ runner.os }}-${{ github.workspace }}-${{ steps.setup-python.outputs.python-version }}-${{ hashFiles('**/poetry.lock') }}
 
       - name: Install python dependencies
         if: steps.cached-poetry-dependencies.outputs.cache-hit != 'true'
