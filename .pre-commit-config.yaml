@@ -3,10 +3,11 @@ repos:
     rev: v6.0.0
     hooks:
       - id: trailing-whitespace
-        exclude: "docs"
+        exclude: "^(docs|output)/"
       - id: check-added-large-files
         exclude: "docs|output"
       - id: check-json
+        exclude: "^output/"
       - id: check-ast
       - id: check-merge-conflict
       - id: check-toml
