@@ -1,0 +1,947 @@
+[
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@m.malikquazi",
+        "author_name": "MUQTADIRMALIK QUAZI",
+        "num_followers": 51,
+        "short_bio": "Platform Engineer writing about Databricks, Terraform & DevOps, plus honest thoughts on habits, mindset and the psychology of everyday life."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@andrii.suruhov",
+        "author_name": "Andrii Suruhov",
+        "num_followers": 13,
+        "short_bio": "Data Engineer building agentic analytics systems -- LangGraph, RAG, and agentic SQL generation. Writing about what actually works in production."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@sophiamsac",
+        "author_name": "Sophia Sacatani",
+        "num_followers": 13,
+        "short_bio": "A data analyst exploring machine learning models"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@rfsales",
+        "author_name": "Rafael Sales",
+        "num_followers": 3,
+        "short_bio": "Python, TypeScript, Go & Rust • AWS, Oracle, GCP & Azure • AI/ML, Cloud Architecture & DevOps • Open Source Contributor • AWS Community Builders Member"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@greg.biegel",
+        "author_name": "Greg Biegel",
+        "num_followers": 59,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@osmansar_23665",
+        "author_name": "Osman Sarı",
+        "num_followers": 2,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@eromonsei.o.samson",
+        "author_name": "Eromonsei O Samson",
+        "num_followers": 14,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@infinitylearnings1201",
+        "author_name": "THE BRICK LEARNING",
+        "num_followers": 2973,
+        "short_bio": "A DATA & AI learning on Databricks platform."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@moganakumaran",
+        "author_name": "Mogana Kumaran",
+        "num_followers": 19,
+        "short_bio": "Data & AI Engineering Leader focused on Enterprise Data Platform ,Architecture, Enterprise AI, RAG systems, and production-scale AI delivery."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@stefanko-ch",
+        "author_name": "Stefan Koch",
+        "num_followers": 93,
+        "short_bio": "Principal Consultant at Nitako GmbH. Instructor and Director of Studies at University. A former police officer and IT forensic scientist. Thoughts are my own."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@hartlesskl",
+        "author_name": "Karen Hartless",
+        "num_followers": 79,
+        "short_bio": "Data architect at UAB. I write about Microsoft Fabric, dbt, and building data platforms for universities and non-profits with small teams."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@tobye070",
+        "author_name": "OLUWATOBI A.DAVIDS",
+        "num_followers": 105,
+        "short_bio": "DATA ANALYST Passionate about Empowerment, Economy, & Enterprise"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@luthfirdty",
+        "author_name": "Luthfi Raditya",
+        "num_followers": 21,
+        "short_bio": "https://github.com/luthfiraditya https://www.linkedin.com/in/luthfiraditya/"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@asaijo",
+        "author_name": "Atsushi Saijo",
+        "num_followers": 3,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@mehmetanil.gokce",
+        "author_name": "Anıl Gökçe",
+        "num_followers": 1,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@amitdassit",
+        "author_name": "Amit Dass",
+        "num_followers": 70,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@philipp.tiefenbacher_42173",
+        "author_name": "Philipp Tiefenbacher",
+        "num_followers": 43,
+        "short_bio": "I am specializing in enterprise AI & data platforms - mostly for FINS"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@cloudwithazeem",
+        "author_name": "Cloud With Azeem",
+        "num_followers": 3798,
+        "short_bio": "Exploring cloud infrastructure, data engineering, distributed systems, and AI infrastructure."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@jonathangueedes",
+        "author_name": "Jonathan Guedes",
+        "num_followers": 2,
+        "short_bio": "Staff Data Platform Engineer no Itaú Unibanco. Em dados desde 2018, lidero arquitetura e plataformas críticas em escala (Big Data & AWS), de DevOps a Staff."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@likkilaxminarayana",
+        "author_name": "Laxminarayana Likki",
+        "num_followers": 204,
+        "short_bio": "BI consultant with 14+ years of experience. Writing about dbt, Looker, analytics engineering, and best practices for building reliable data models."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@venkatekkuluri",
+        "author_name": "Venkata Narayana Ekkuluri",
+        "num_followers": 6,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@soner_huseyin",
+        "author_name": "Soner Kılıçarslan",
+        "num_followers": 3,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@prasadms.it83",
+        "author_name": "M.S.Prasad",
+        "num_followers": 68,
+        "short_bio": "Sr, Architect with 18+yrs of exp in Datawarehouse, Data Lakehouse, Azure Synapse, Databricks, Microsoft Fabric."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@wasanarajapaksha355",
+        "author_name": "Pages Along the Way",
+        "num_followers": 33,
+        "short_bio": "A little bit of life, a little bit of psychology and a lot of figuring things out. Sharing personal experiences and thoughts along the way."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@srichandananallavelly31",
+        "author_name": "Srichandana Nallavelly",
+        "num_followers": 1,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@sohamchaudhari13",
+        "author_name": "Soham Chaudhari",
+        "num_followers": 20,
+        "short_bio": "Exploring AI, GenAI, Data Engineering & ML. Building prototypes, breaking things, debugging my way out, and sharing what I learn. 😄"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@luciana.sampaio84",
+        "author_name": "Luciana Sampaio",
+        "num_followers": 35,
+        "short_bio": "Engenharia de Dados, arquiteturas modernas (Lakehouse, Data Mesh, streaming), infraestrutura para IA (GPU, bancos vetoriais, orquestração)."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@geekycodes",
+        "author_name": "Ved Prakash",
+        "num_followers": 261,
+        "short_bio": "AI Engineer"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@ashish22795",
+        "author_name": "Ashish Shivatare",
+        "num_followers": 6,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@nksnaveen13",
+        "author_name": "Naveen Sorout",
+        "num_followers": 122,
+        "short_bio": "Certified Data Engineer"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@sriwworldofcoding",
+        "author_name": "Sriw World of Coding",
+        "num_followers": 569,
+        "short_bio": "YOUTUBE : https://www.youtube.com/@sriwworldofcoding?sub_confirmation=1"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@debayankar",
+        "author_name": "Debayan Kar",
+        "num_followers": 190,
+        "short_bio": "Senior BI Architect & freelance consultant. I write about Power BI, Microsoft Fabric, Databricks, and where AI actually helps (and doesn't) in BI work."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@bengisubostanci0",
+        "author_name": "Bengisu Bostancı",
+        "num_followers": 5,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@annesha.das94",
+        "author_name": "Annesha Das",
+        "num_followers": 28,
+        "short_bio": "DC Architect | dbt | Redshift | Airflow | Ex-JPMorgan Chase | Ex-Amazon"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@sumit.ranjan.panda",
+        "author_name": "Sumit Ranjan Panda",
+        "num_followers": 51,
+        "short_bio": "8 years on Databricks. I build games and guides that make the platform easier to learn."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@ahmedanwar-45178",
+        "author_name": "Ahmed Anwar",
+        "num_followers": 6,
+        "short_bio": "Data Engineer"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@devendrayadav2494",
+        "author_name": "Devendra Yadav",
+        "num_followers": 28,
+        "short_bio": "Analytics and data enthusiast exploring data engineering, Spark, pipelines, and business insights. Sharing my learning on data, tech, and finance in simple word"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@santosh-shinde",
+        "author_name": "Santosh Shinde",
+        "num_followers": 3187,
+        "short_bio": "I ship ML, LLM, and data products by day and write about the messy parts — RAG, evals, lakehouses, and what actually survives contact with users."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@yasser_6824",
+        "author_name": "Yasser Arafat Mohamed Aliyar",
+        "num_followers": 6,
+        "short_bio": "Founder of rehladigital.com. Writing about Databricks and AI, checked against the official release notes."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@digitechsavy",
+        "author_name": "Digi Tech Savvy",
+        "num_followers": 8,
+        "short_bio": "Digi Tech Savvy | Databricks, PySpark & BI enthusiast. Writing crisp how‑tos, interview cheatsheets, and mini projects for data professionals."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@jyotiprakash.behera89",
+        "author_name": "Jyotiprakash Behera (JP)",
+        "num_followers": 18,
+        "short_bio": "CSA — Data & AI at Microsoft | Lifelong learner"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@aagarwal-jobs",
+        "author_name": "Ashok Agarwal",
+        "num_followers": 6,
+        "short_bio": "Data Enthusiast | Data Architect | https://www.linkedin.com/in/erashokagarwal/"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@Benjamin0313",
+        "author_name": "Daisuke",
+        "num_followers": 74,
+        "short_bio": "Snowflake Squad"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@praveen.pc.choudhary",
+        "author_name": "Praveen Choudhary",
+        "num_followers": 9,
+        "short_bio": "Lead Data/Analytics Engineer in Los Angeles. https://www.linkedin.com/in/praveenchoudhary1/"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@adityasamal400",
+        "author_name": "Adityasamal",
+        "num_followers": 0,
+        "short_bio": "Data Engineer at a Big 4 by day, product builder by night. Writing about AI, data, consulting, and the mechanics of sales, marketing & growth."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@mayurmvaity1",
+        "author_name": "Mayur Vaity",
+        "num_followers": 1,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@sandeeparikarevula",
+        "author_name": "Sandeep Arikarevula",
+        "num_followers": 7,
+        "short_bio": "Data Engineer | Aspiring Solution Architect with 9+ yrs on Azure. Sharing practical lessons from real pipelines, not just theory."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@data_engineering_0216",
+        "author_name": "Viral Patel",
+        "num_followers": 452,
+        "short_bio": "Azure Morden Data Platform, Senior Solution Architect, Databricks Champion"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@pattanaikbibhusisa",
+        "author_name": "Bibhusisa Pattanaik",
+        "num_followers": 76,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@akash22675",
+        "author_name": "Akash Singh",
+        "num_followers": 57,
+        "short_bio": "Curious about tech under the hood. Writing about data, AI, software engineering, and real-world solutions. LinkedIn-https://www.linkedin.com/in/akash22675/"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@prashantyadav03082000",
+        "author_name": "Prashant yadav",
+        "num_followers": 1,
+        "short_bio": "Passionate to become Data Scientist."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@choudharyvaishali152",
+        "author_name": "VaishaliChoudhary@Work",
+        "num_followers": 5,
+        "short_bio": "Lead Data Engineer Exploring data systems, one pipeline at a time. Writing about Snowflake, SQL, dbt & what I learn along the way."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@afaribeak",
+        "author_name": "Akosua Kissiedu",
+        "num_followers": 2,
+        "short_bio": "Hey there, I'm Akosua! I'm all about digging into business data to uncover valuable insights"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@waleedali.se",
+        "author_name": "Waleed Al",
+        "num_followers": 0,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@sauravsinghsisodiya",
+        "author_name": "Saurav Kumar",
+        "num_followers": 1564,
+        "short_bio": "Data Engineer | Building clean pipelines, not just code. Writing about modern data tools, Azure, and the real-life side of engineering."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@btgroup107",
+        "author_name": "Bhushan Tile",
+        "num_followers": 4,
+        "short_bio": "Turning complex ideas into practical solutions."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@kulveer.singh",
+        "author_name": "Kulveer Singh",
+        "num_followers": 7,
+        "short_bio": "AI/ML & LLM systems engineer | Cloud analytics on AWS | Writing \"48 Hours in AI\" — a builder's rundown of open-weights models, agents, and infra."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@dynamicdata",
+        "author_name": "Dynamic Data Agency",
+        "num_followers": 21,
+        "short_bio": "Solutions for data-driven decision makers. We love data."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@towards-data-experience",
+        "author_name": "Himanshu Gaurav",
+        "num_followers": 258,
+        "short_bio": "Himanshu is a thought leader in data space who has led, designed, implemented, and maintained highly scalable, resilient, and secure cloud data solutions."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@thom.luq",
+        "author_name": "Thomas Luquet",
+        "num_followers": 6,
+        "short_bio": "Lead Data Engineer - Snowflake / DBT / Fivetran"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@vishaltaneja100",
+        "author_name": "PySpark.in",
+        "num_followers": 2,
+        "short_bio": "I write about SQL and Spark bugs that pass review and break in production, and how to catch them. Free practice problems: pyspark.in"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@kamal.thapa",
+        "author_name": "Kamal Thapa",
+        "num_followers": 10,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@richardhightower",
+        "author_name": "Rick Hightower",
+        "num_followers": 4713,
+        "short_bio": "Anthropic Claude Certified Architect I AI Harness Engineering, ex-Apple, Capital 1, NFL | Helps CTOs turn prototype agents into reliable, long-running systems"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@nikhithapalakurla",
+        "author_name": "Nikhitha",
+        "num_followers": 10,
+        "short_bio": "Aspiring Data Analyst | Learning SQL & Python through hands-on projects | Sharing beginner-friendly data concepts"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@Bricksnotes",
+        "author_name": "BricksNotes for Data Engineers",
+        "num_followers": 98,
+        "short_bio": "Team BricksNotes. We write about data engineering with Databricks. Practice-first learning at bricksnotes.com"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@sjksingh",
+        "author_name": "Sanjeev Singh",
+        "num_followers": 345,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@gema.correa",
+        "author_name": "Gema Correa",
+        "num_followers": 106,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@rajniashish",
+        "author_name": "Ashish",
+        "num_followers": 15,
+        "short_bio": "Your friendly neighborhood Data Engineer https://datathisweek.com/"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@manjushasinght",
+        "author_name": "Manjushasinght",
+        "num_followers": 1,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@berke_datanalyzer3",
+        "author_name": "Berke Turan",
+        "num_followers": 2,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@thangasamy3",
+        "author_name": "Thangasamy Thaivasilai",
+        "num_followers": 0,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@krkannan",
+        "author_name": "Kannan K R",
+        "num_followers": 173,
+        "short_bio": "Hello, I am Kannan and I am a technical blog writer. Always learning and growing through writing and connecting with others."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@rahuljhaver.1990",
+        "author_name": "RahulJhaver",
+        "num_followers": 0,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@mertali-erntrk",
+        "author_name": "Mert Ali ERENTÜRK",
+        "num_followers": 1,
+        "short_bio": "Researcher and Developer"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@lhungen",
+        "author_name": "Henry",
+        "num_followers": 1332,
+        "short_bio": "I am writing about data and sharing how I used AI to level up my learning. Contact: lhungen@gmail.com"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@andresvelasco.me",
+        "author_name": "Andres Velasco Garcia",
+        "num_followers": 13,
+        "short_bio": "Built mission-critical systems in telco, now shaping scalable data platforms and guiding teams across engineering, analytics, and AI."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@deepakjonnadula2406",
+        "author_name": "Deepak Jonnadula",
+        "num_followers": 1,
+        "short_bio": "Data Engineer · AWS, PySpark, Airflow & Databricks · I test data tools hands-on and write about building pipelines you can trust."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@tajamulkhan",
+        "author_name": "Tajamul Khan",
+        "num_followers": 240,
+        "short_bio": "Senior Data Scientist | AI ML Engineer | 300K+ Fam | LinkedIn: https://www.linkedin.com/in/tajamulkhann/ YT: https://www.youtube.com/@TajamulCodes"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@manabian",
+        "author_name": "manabian",
+        "num_followers": 20,
+        "short_bio": "Architect and application developer in the DWH and BI domains, specializing in building Lakehouse architecture on Databricks (Spark) in Japanese."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@jyolsna_32868",
+        "author_name": "Jyolsna",
+        "num_followers": 2,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@javendia",
+        "author_name": "Javier Buendía Carrera",
+        "num_followers": 12,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@hello_27440",
+        "author_name": "Arisyn",
+        "num_followers": 2,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@okpeamaka8",
+        "author_name": "Gemma ✨",
+        "num_followers": 60,
+        "short_bio": "Hello 😎👋 I am a Data and Analytics Engineer with a strong focus on building scalable data architectures and analytics solutions."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@petascalelabs",
+        "author_name": "Petascale Labs",
+        "num_followers": 9,
+        "short_bio": "Data engineering from the bytes up. Query engines, streaming, and lakehouse internals, with practical examples. Explore petascalelabs.com."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@ercanergen",
+        "author_name": "Ercan Ergen",
+        "num_followers": 2,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@sadalirana",
+        "author_name": "Sadaqat Ali",
+        "num_followers": 0,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@sundarleads",
+        "author_name": "Yougasundar Panneer Selvam",
+        "num_followers": 33,
+        "short_bio": "I write about Pyspark, Databricks, Azure/AWS, Data Engineering, Data Science . LinkedIn : https://www.linkedin.com/in/yougasundar-panneerselvam/"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@prastogi957",
+        "author_name": "Parth Rastogi",
+        "num_followers": 0,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@arisyndata",
+        "author_name": "ArisynData",
+        "num_followers": 2,
+        "short_bio": "ArisynData helps enterprises discover trusted relationships across fragmented data and turn them into reliable AI analytics."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@pchandrika0613",
+        "author_name": "Chandrika Pathakamuri",
+        "num_followers": 18,
+        "short_bio": "Analytics Engineer building scalable ETL systems in Microsoft Fabric. Writing about medallion architecture and modern data platforms."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@abhishekkrgupta0",
+        "author_name": "Abhishek Kumar Gupta",
+        "num_followers": 1004,
+        "short_bio": "I build smart data systems that think, act, and fix themselves. Writing real-world guides on GenAI, LLMs, observability, and everything in between."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@cheshtapathak",
+        "author_name": "Cheshtapathak",
+        "num_followers": 1,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@durgeshmishrablog",
+        "author_name": "Durgesh Mishra",
+        "num_followers": 12,
+        "short_bio": "Senior Cloud Engineer | Azure Networking · Security · Architecture | AZ-305 · AZ-700 · AZ-104 | Writing about real-world Cloud problems and UseCases."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@sreemala85",
+        "author_name": "Sreemala Singha",
+        "num_followers": 53,
+        "short_bio": "https://www.buymeacoffee.com/sreemala85w"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@rohinmahesh",
+        "author_name": "Rohin Mahesh",
+        "num_followers": 2,
+        "short_bio": "AI Engineering Leader. Full-Stack AI Engineering."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@thanapon.archint",
+        "author_name": "Thanapon Archint",
+        "num_followers": 0,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@nidhig631",
+        "author_name": "Namaste Databricks",
+        "num_followers": 3009,
+        "short_bio": "Namaste Databricks is your go-to space for hands-on insights, real-world implementations, and deep dives into the Databricks ecosystem and practical lessons."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@thisisabuzarnaqvi",
+        "author_name": "Muhammad Abuzar Naqvi",
+        "num_followers": 9,
+        "short_bio": "SEO Consultant & Writer"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@Ahmed_Abdulwahid",
+        "author_name": "Ahmed Abdulwahid",
+        "num_followers": 214,
+        "short_bio": "Solution Architect 🏛️ | Helping You Grow as a Data Genius 😎 | Driving Your Business to New Heights 📈 👉 https://www.linkedin.com/in/ahmed-abdulwahid"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@yadiguzel",
+        "author_name": "Yildirim Adiguzel",
+        "num_followers": 6,
+        "short_bio": "Building the Data Foundations for AI, Automation, and Innovation"
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@Harshit_Chouhan",
+        "author_name": "Harshit Chouhan",
+        "num_followers": 4,
+        "short_bio": "Co-Founder & CPO at Colrows. Ex-Microsoft Copilot, IIT Kharagpur. Building AI that helps enterprises unlock intelligence from unstructured data and knowledge."
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@oelghareeb",
+        "author_name": "Omar Elgharib",
+        "num_followers": 12,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@sansikak",
+        "author_name": "Sansika Kodithuwakku",
+        "num_followers": 1,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@imawanish902",
+        "author_name": "AWANISH KUMAR",
+        "num_followers": 1,
+        "short_bio": ""
+    },
+    {
+        "extraction_id": "938fb1ba-40b6-433a-b436-b6ecc6bbcbee",
+        "extracted_at": "2027-01-01 04:00:48.508923",
+        "extracted_at_epoch": 1798776048,
+        "author_url": "https://medium.com/@kumarvyas4853",
+        "author_name": "Pusp Kumar vyas",
+        "num_followers": 9,
+        "short_bio": "Data Engineer passionate about Databricks, Spark, Azure, and SQL. Writing technical guides, performance tips, and real-world data engineering."
+    }
+]
